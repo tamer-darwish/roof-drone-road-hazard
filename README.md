@@ -2,7 +2,7 @@
 
 Code and measured results for a study asking how much warning time a camera carried on the roof of a car buys over the driver's own eye, and what that does to traffic at a hazard.
 
-Authors: Tamer Darwish (Valeo Egypt), Alyaa Abdo Hassan (Helwan University, Faculty of Technology and Education, Department of Electrical Engineering).
+Authors: Alyaa Abdo Hassan, Tamer Darwish (Faculty of Technology and Education, Capital University, Egypt).
 
 ## What is in here
 
@@ -19,7 +19,8 @@ Authors: Tamer Darwish (Valeo Egypt), Alyaa Abdo Hassan (Helwan University, Facu
 | `sumo_zone3.json` | simulation results, 5 seeds, sensitivity band | data |
 | `train_cnn.py`, `eval_range.py`, `fetch_data.py`, `convert_to_yolo.py`, `rrlib.py`, `test_rrlib.py` | the GPU training and evaluation package for the CNN run | on a CUDA machine |
 | `TRAINING_README.md` | step-by-step instructions for the CNN run on Windows | text |
-| `manuscript_draft_v2.md` | the manuscript draft | text |
+| `manuscript_final.md` | the manuscript, with measured results, figures and tables | text |
+| `range_china.json` | detector recall by image scale and by object pixel height, RDD2022 China_Drone, 481 held-out images | data |
 | `references_verified.txt` | the reference list, each entry checked against OpenAlex | text |
 
 ## What is measured and what is not
