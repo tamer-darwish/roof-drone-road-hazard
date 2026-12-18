@@ -1,0 +1,53 @@
+1. American Association of State Highway and Transportation Officials (2018). A Policy on Geometric Design of Highways and Streets (7th ed.). AASHTO, Washington, DC.
+
+2. Deeksha Arya, Hiroya Maeda, Sanjay Kumar Ghosh, Durga Toshniwal, Hiroshi Omata, Takehiro Kashiyama, et al. (2020). Global Road Damage Detection: State-of-the-art Solutions. IEEE International Conference on Big Data (BigData), 5533. https://doi.org/10.1109/bigdata50022.2020.9377790
+
+3. Deeksha Arya, Hiroya Maeda, Sanjay Kumar Ghosh, Durga Toshniwal, & Yoshihide Sekimoto (2022). RDD2022: A multi-national image dataset for automatic road damage detection. arXiv:2209.08538. https://doi.org/10.1002/gdj3.260
+
+4. Yackob Astor, Yasuyuki Nabesima, Retno Utami, Atmy Verani Rouly Sihombing, Muhammad Imam Adli, & Muhammad Rizki Firdaus (2023). Unmanned aerial vehicle implementation for pavement condition survey. Transportation Engineering, 12, 100168. https://doi.org/10.1016/j.treng.2023.100168
+
+5. Marco Bassani, Lorenzo Catani, A. Salussolia, & Chih-Chieh Yang (2019). A driving simulation study to examine the impact of available sight distance on driver behavior along rural highways. Accident Analysis & Prevention, 131, 200. https://doi.org/10.1016/j.aap.2019.07.003
+
+6. Holger Caesar, Varun Bankiti, Alex Lang, Sourabh Vora, Venice Erin Liong, Qiang Xu, et al. (2020). nuScenes: A Multimodal Dataset for Autonomous Driving. IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, 11618. https://doi.org/10.1109/cvpr42600.2020.01164
+
+7. Claudia Campolo, Antonella Molinaro, Antoine O. Berthet, & Alexey V. Vinel (2019). On Latency and Reliability of Road Hazard Warnings Over the Cellular V2X Sidelink Interface. IEEE Communications Letters, 23(11), 2135. https://doi.org/10.1109/lcomm.2019.2931686
+
+8. François Char, Thierry Serre, Sabine Compigne, & Pablo Puente Guillen (2020). Car-to-cyclist forward collision warning effectiveness evaluation: a parametric analysis on reconstructed real accident cases. International Journal of Crashworthiness, 27(1), 34. https://doi.org/10.1080/13588265.2020.1773740
+
+9. Amita Dhiman, & Reinhard Klette (2019). Pothole Detection Using Computer Vision and Learning. IEEE Transactions on Intelligent Transportation Systems, 21(8), 3536. https://doi.org/10.1109/tits.2019.2931297
+
+10. Suliman A. Gargoum, Mostafa H. Tawfeek, Karim El‐Basyouny, & James C. Koch (2018). Available sight distance on existing highways: Meeting stopping sight distance requirements of an aging population. Accident Analysis & Prevention, 112, 56. https://doi.org/10.1016/j.aap.2018.01.001
+
+11. Andreas Geiger, Philip Lenz, & R. Urtasun (2012). Are we ready for autonomous driving? The KITTI vision benchmark suite. IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, 3354. https://doi.org/10.1109/cvpr.2012.6248074
+
+12. Gege Guo, & Zhenyu Zhang (2022). Road damage detection algorithm for improved YOLOv5. Scientific Reports, 12(1), 15523. https://doi.org/10.1038/s41598-022-19674-8
+
+13. Douglas W. Harwood, & Karin M. Bauer (2015). Effect of Stopping Sight Distance on Crashes at Crest Vertical Curves on Rural Two-Lane Highways. Transportation Research Record Journal of the Transportation Research Board, 2486(1), 45. https://doi.org/10.3141/2486-06
+
+14. Indiana Department of Transportation. Design Manual, Part 5, Volume 1, Chapter 42, Figure 42-1A (stopping sight distance) and Chapter 44, Figure 44-3A (K values for crest vertical curves), metric edition. https://www.in.gov/dot/div/contracts/standards/
+
+15. Kristofer D. Kusano, & Hampton Clay Gabler (2015). Comparison of Expected Crash and Injury Reduction from Production Forward Collision and Lane Departure Warning Systems. Traffic Injury Prevention, 16(sup2), S109. https://doi.org/10.1080/15389588.2015.1063619
+
+16. Xiong Li, Jiawei Tan, Anfeng Liu, Pandi Vijayakumar, Neeraj Kumar, & Mamoun Alazab (2020). A Novel UAV-Enabled Data Collection Scheme for Intelligent Transportation System Through UAV Speed Control. IEEE Transactions on Intelligent Transportation Systems, 22(4), 2100. https://doi.org/10.1109/tits.2020.3040557
+
+17. Pablo Álvarez López, Evamarie Wießner, Michael Behrisch, Laura Bieker-Walz, Jakob Erdmann, Yun-Pang Flötteröd, et al. (2018). Microscopic Traffic Simulation using SUMO. IEEE International Conference on Intelligent Transportation Systems (ITSC), 2575. https://doi.org/10.1109/itsc.2018.8569938
+
+18. Hiroya Maeda, Takehiro Kashiyama, Yoshihide Sekimoto, Toshikazu Seto, & Hiroshi Omata (2020). Generative adversarial network for road damage detection. Computer-Aided Civil and Infrastructure Engineering, 36(1), 47. https://doi.org/10.1111/mice.12561
+
+19. Hiroya Maeda, Yoshihide Sekimoto, Toshikazu Seto, Takehiro Kashiyama, & Hiroshi Omata (2018). Road Damage Detection and Classification Using Deep Neural Networks with Smartphone Images. Computer-Aided Civil and Infrastructure Engineering, 33(12), 1127-1141. https://doi.org/10.1111/mice.12387
+
+20. Hamid Menouar, İsmail Güvenç, Kemal Akkaya, Arif Selcuk Uluagac, Abdullah Kadri, & Adem Tuncer (2017). UAV-Enabled Intelligent Transportation Systems for the Smart City: Applications and Challenges. IEEE Communications Magazine, 55(3), 22. https://doi.org/10.1109/mcom.2017.1600238cm
+
+21. Yifan Pan, Xianfeng Zhang, Guido Cervone, & Liping Yang (2018). Detection of Asphalt Pavement Potholes and Cracks Based on the Unmanned Aerial Vehicle Multispectral Imagery. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 11(10), 3701. https://doi.org/10.1109/jstars.2018.2865528
+
+22. Long Ngo Hoang Truong, Omar E. Mora, Wen Cheng, Hairui Tang, & Mankirat Singh (2021). Deep Learning to Detect Road Distress from Unmanned Aerial System Imagery. Transportation Research Record Journal of the Transportation Research Board, 2675(9), 776. https://doi.org/10.1177/03611981211004973
+
+23. Wenzhe Wang, Bin Wu, Sixiong Yang, & Zhixiang Wang (2018). Road Damage Detection and Classification with Faster R-CNN. IEEE International Conference on Big Data (BigData), 5220. https://doi.org/10.1109/bigdata.2018.8622354
+
+24. Jonathan S. Wood, & Eric T. Donnell (2017). Stopping Sight Distance and Available Sight Distance: New Model and Reliability Analysis Comparison. Transportation Research Record Journal of the Transportation Research Board, 2638(1), 1. https://doi.org/10.3141/2638-01
+
+25. Guangtao Xue, Hongzi Zhu, Zhenxian Hu, Jiadi Yu, Yanmin Zhu, & Yuan Luo (2016). Pothole in the Dark: Perceiving Pothole Profiles with Participatory Urban Vehicles. IEEE Transactions on Mobile Computing, 16(5), 1408. https://doi.org/10.1109/tmc.2016.2597839
+
+26. Fan Yang, Lei Zhang, Sijia Yu, Danil V. Prokhorov, Xue Mei, & Haibin Ling (2019). Feature Pyramid and Hierarchical Boosting Network for Pavement Crack Detection. IEEE Transactions on Intelligent Transportation Systems, 21(4), 1525-1535. https://doi.org/10.1109/tits.2019.2910595
+
+27. Fisher Yu, Haofeng Chen, Xin Wang, Wenqi Xian, Yingying Chen, Fangchen Liu, et al. (2020). BDD100K: A Diverse Driving Dataset for Heterogeneous Multitask Learning. IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, 2633. https://doi.org/10.1109/cvpr42600.2020.00271
