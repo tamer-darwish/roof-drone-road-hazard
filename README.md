@@ -27,7 +27,9 @@ Authors: Alyaa Abdo Hassan, Tamer Darwish (Faculty of Technology and Education, 
 
 Measured: the geometry results, the baseline detector results, the simulation results over five seeds.
 
-Not measured yet: the convolutional detector's recognition curve. The CNN column of Table 3 in the manuscript is empty on purpose. No projected number appears anywhere in this repository or in the draft.
+Measured: the geometry results, the baseline detector results, the end-to-end detector's recall against object pixel height (`range_china.json`, and Table 3 in the manuscript), and the simulation results over five seeds.
+
+The detector curve is measured, not projected: `range_china.json` holds this run's recall at nine image scales and its recall pooled by object pixel height, and the numbers in the manuscript are those values.
 
 ## Reproducing
 
@@ -36,6 +38,14 @@ Geometry: `python sight_distance.py` then `python sweep.py` then `python figures
 Baseline detector: download the RDD2022 China_Drone subset with `python fetch_data.py`, then `python degrade_eval2.py`. CPU only, about a minute.
 
 Simulation: install Eclipse SUMO (`pip install eclipse-sumo`), then `python run_zone3.py 5 1`. Five seeds take about two minutes on one core.
+
+CNN training (Colab): the whole run, from a fresh Colab runtime:
+
+```
+!git clone -q https://github.com/tamer-darwish/roof-drone-road-hazard.git work && cd work && pip -q install ultralytics remotezip && python fetch_data.py && python convert_to_yolo.py --src data/China_Drone/train --out dataset && nvidia-smi --query-gpu=name,memory.total --format=csv && python train_cnn.py --data dataset/data.yaml --epochs 40
+```
+
+It needs a CUDA GPU (a free Colab GPU runtime is enough; the `nvidia-smi` call prints which one you got). It writes the trained detector and its training metrics to `work/runs/rdd_china_drone/`, with the weights at `work/runs/rdd_china_drone/weights/best.pt`, and prints the next command, `python eval_range.py --weights runs/rdd_china_drone/weights/best.pt` (add `--out range_china.json` to write the file held here), which turns the trained detector into the recall-versus-object-size table.
 
 ## Licence
 
